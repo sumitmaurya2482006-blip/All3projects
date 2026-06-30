@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Professional Resume</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Georgia, serif;
+}
+
+body{
+    background:#dcdcdc;
+    padding:20px;
+}
+
+
+.resume{
+    max-width:1200px;
+    margin:auto;
+    display:grid;
+    grid-template-columns:70% 30%;
+    background:#fff;
+    min-height:1500px;
+    box-shadow:0 0 20px rgba(0,0,0,0.15);
+}
+
+.nav-buttons{
+    display:flex;
+    gap:105px;
+    margin-bottom:30px;
+    flex-wrap:wrap;
+}
+
+.nav-buttons button{
+    background:#006d6f;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    font-size:16px;
+    border-radius:5px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.nav-buttons button:hover{
+    background:#008b8b;
+}
+
+/* LEFT SIDE */
+
+.left{
+    background:#fff;
+    padding:35px;
+}
+
+h1{
+    font-size:48px;
+    color:#444;
+    margin-bottom:8px;
+}
+
+.designation{
+    color:#1aa7a7;
+    font-size:20px;
+    margin-bottom:15px;
+}
+
+.contact{
+    display:flex;
+    flex-wrap:wrap;
+    gap:20px;
+    color:#666;
+    margin-bottom:40px;
+}
+
+.section{
+    margin-bottom:40px;
+}
+
+.section h2{
+    font-size:28px;
+    color:#444;
+    border-bottom:2px solid #d8d8d8;
+    padding-bottom:10px;
+    margin-bottom:20px;
+}
+
+.summary{
+    color:navy;
+    line-height:1.5;
+    font-size: 20px;
+}
+
+.job{
+    margin-bottom:35px;
+}
+
+
+.job-head h3{
+    color:#333;
+    font-size:28px;
+}
+
+.job-head span{
+    color:#555;
+}
+
+.company{
+    color:#1aa7a7;
+    font-size:22px;
+    margin-bottom:10px;
+
+}
+
+.job ul{
+    padding-left:20px;
+    line-height:1.8;
+    color:#555;
+}
+
+.languages{
+    display:flex;
+    justify-content:space-between;
+    gap:30px;
+}
+
+.language{
+    width:100%;
+}
+
+.bar{
+    height:10px;
+    background:#ddd;
+    border-radius:20px;
+    margin-top:8px;
+}
+
+.fill{
+    width:90%;
+    height:100%;
+    background:#008b8b;
+    border-radius:20px;
+}
+
+.spanish{
+    width:98%;
+}
+
+.interests{
+    display:flex;
+    gap:20px;
+}
+
+.interest{
+    flex:1;
+    background:#f7f7f7;
+    padding:15px;
+    border-radius:8px;
+}
+
+.interest h4{
+    margin-bottom:10px;
+    color:#333;
+}
+
+.interest p{
+    color:navy;
+    line-height:1.6;
+    font-size: 20px;
+}
+
+/* RIGHT SIDE */
+
+.right{
+    background:#006d6f;
+    color:#fff;
+    padding:40px 30px;
+}
+
+.profile{
+    text-align:center;
+    margin-bottom:40px;
+}
+
+.profile img{
+    width:170px;
+    height:170px;
+    border-radius:70%;
+    object-fit:cover;
+    border:5px solid rgba(255,255,255,0.2);
+}
+
+.right-section{
+    margin-bottom:40px;
+}
+
+.right-section h2{
+    font-size:26px;
+    border-bottom:2px solid rgba(255,255,255,0.4);
+    padding-bottom:10px;
+    margin-bottom:20px;
+}
+
+.item{
+    margin-bottom:20px;
+}
+
+.item h4{
+    margin-bottom:8px;
+    font-size:20px;
+}
+
+.item p{
+    line-height:1.6;
+}
+
+.skills{
+    list-style:none;
+}
+
+.skills li{
+    margin-bottom:12px;
+}
+
+.edu h3,
+.course h3{
+    margin-bottom:10px;
+}
+
+.edu p,
+.course p{
+    line-height:1.6;
+}
+
+@media(max-width:900px){
+
+.resume{
+    grid-template-columns:1fr;
+}
+
+}
+</style>
+</head>
+<body>
+
+<!-- Navigation Buttons -->
+<div class="nav-buttons">
+    <button onclick="document.getElementById('aboutme').scrollIntoView({behavior:'smooth'})">
+        <a href="file:///C:/Users/sumit/OneDrive/Desktop/Intern%20Presentation/Aboutme%20page.html">About Me</a>
+    </button>
+
+    <button onclick="document.getElementById('learning').scrollIntoView({behavior:'smooth'})">
+        <a href="file:///C:/Users/sumit/OneDrive/Desktop/Intern%20Presentation/My%20learning.html">My Learning</a>
+    </button>
+
+    <button onclick="document.getElementById('project').scrollIntoView({behavior:'smooth'})">
+        <a href="file:///C:/Users/sumit/OneDrive/Desktop/Intern%20Presentation/My%20project.html">My Project</a>
+    </button>
+</div>
+
+<div class="resume">
+
+    <!-- LEFT Side Section -->
+
+
+    <div class="left">
+
+
+        <h1>SUMIT MAURYA</h1>
+
+        <div class="designation">
+            BCA Student | Aspiring Software Developer | Web Development | Programming
+        </div>
+
+
+        <div class="contact">
+            <span>📞 9220420416</span>
+            <span>✉️ sumitmaurya2482006@gmail.com</span>
+            <span>🔗 linkedin.com/in/sumit-maurya-388382379 </span>
+            <span>📍 Gurugram, Haryana, India </span>
+        </div>
+
+
+
+        <div class="section">
+            <h2>SUMMARY</h2>
+
+            <p class="summary">
+                Motivated BCA student currently pursuing Bachelor of Computer Applications from Gurugram University. Strong interest in programming, web development, and real-world project building. Skilled in HTML, CSS, JavaScript, C, C++, Python, and database concepts. Eager to gain practical industry exposure through internships and projects while continuously improving technical and problem-solving abilities.
+            </p>
+        </div>
+
+
+
+        <div class="section">
+            <h2>EXPERIENCE</h2>
+
+            <div class="job">
+
+                <div class="job-head">
+<h3>Fresher</h3>
+<p style=" color: navy; font-size: 20px;">Currently focusing on academic learning, project development, technical skill enhancement, and participation in college activities. Actively involved in leadership, event management, and team coordination activities while building practical knowledge through projects and industrial exposure.</p>
+                                    </div>
+
+
+                <div class="company"></div>
+                
+            </div>
+
+
+
+            <div class="job">
+
+                <div class="job-head">
+<h3>Projects</h3><br>
+                    
+                                    </div>
+
+
+                <div class="company">Portfolio Website</div>
+<p style=" color: navy; font-size: 20px;">Developed a personal portfolio website using HTML, CSS, and JavaScript.
+Showcases technical skills, projects, and personal achievements.
+Improved frontend development and responsive design skills.
+</p>
+
+                
+            </div>
+
+
+
+            <div class="job">
+
+                <div class="job-head">
+                    
+                                    </div>
+
+
+                <div class="company">Student Management System</div>
+<p style=" color: navy; font-size: 20px;">Developed a mini project to manage student records.
+Applied programming concepts and logical problem-solving techniques.
+Gained practical experience in software development fundamentals.</p>
+                
+            </div>
+
+        </div>
+
+
+<div class="right-section course">
+
+            <h2>TRAINING / EXPOSURE</h2>
+
+          <ul style=" color: navy; font-size: 20px;"><li>  Industrial Visit – Mother Dairy
+Learned about production processes, quality control, and workflow management.</li>
+<li>What India Thinks Today
+Participated in the event at Bharat Mandapam, New Delhi.</li>
+<li>AI Summit
+Attended AI Summit at Bharat Mandapam, New Delhi, gaining exposure to emerging technologies and industry trends.</li></ul>
+        </div>
+
+
+        <div class="section">
+
+            <h2>LANGUAGES</h2>
+
+            <div class="languages">
+
+                <div class="language">
+                    <p>English</p>
+
+                    <div class="bar">
+                        <div class="fill"></div>
+                    </div>
+                </div>
+
+                <div class="language">
+                    <p>Hindi</p>
+
+                    <div class="bar">
+                        <div class="fill spanish"></div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <div class="section">
+
+            <h2>INTERESTS</h2>
+
+            <div class="interests">
+
+<div class="interest">
+                    <h4>INTEREST</h4>
+                    <p>
+Web Development, 
+Software Development, 
+Artificial Intelligence, 
+Continuous Learning, 
+Team Collaboration, 
+Event Management,                    </p>
+                </div>
+
+<div class="interest">
+                    <h4>STRENGTHS</h4>
+                    <p>
+Quick Learner, 
+Positive Attitude, 
+Teamwork, 
+Problem Solving, 
+Communication Skills, 
+Time Management, 
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+
+    <!-- RIGHT Side Section -->
+
+    <div class="right">
+
+
+        <div class="profile">
+            <img src="C:\Users\sumit\OneDrive\Desktop\Intern Presentation\Allscreenshots\IMG_20260218_104650.jpg" alt="Profile">
+        </div>
+
+        <div class="right-section">
+
+
+ <h2>KEY ACHIEVEMENTS</h2>
+
+            <div class="item">
+                <h4>Leadership & Team Management</h4>
+                <p>Led a team during the Ad Mad Competition, managing coordination and presentations effectively.</p>
+            </div>
+
+            <div class="item">
+                <h4>Event Management</h4>
+                <p>Successfully coordinated and managed the college farewell event from planning to execution.</p>
+            </div>
+
+            <div class="item">
+                <h4>Volunteer Experience</h4>
+                <p>Contributed to the Anugraha Program by assisting in event management and operations.</p>
+            </div>
+
+            <div class="item">
+                <h4>Class Representation</h4>
+                <p>Represented the class during the Best Out of Waste competition and coordinated participation activities.   </p>
+            </div>
+        </div>
+
+
+
+<div class="right-section edu">
+
+            <h2>EDUCATION</h2>
+
+<h3>Bachelor of Computer Applications (BCA)</h3>
+<h4>FORE Academy of Management Education (FAME)</h4>
+<p><b>Gurugram University</b></p>
+<p>2024 – 2027 (Expected)</p><br>
+
+<h3>Higher Secondary (12th)</h3>
+<h4>Govt. Model Sanskriti Senior Secondary School, Gurugram</h4>
+<p>CBSE Board – 2024</p><br>
+
+<h3>Secondary (10th)</h3>
+<h4>Vats Vidya Mandir Senior Secondary School, Jhajjar</h4>
+<p>CBSE Board – 2022</p>
+
+        </div>
+
+
+
+ <div class="right-section">
+
+            <h2>SKILLS</h2>
+
+            <ul class="skills">
+<li>HTML</li>
+<li>CSS</li>
+<li> JavaScript</li>
+<li>C Programming</li>
+<li>C++</li>
+<li>Python</li>
+<li>MySQL</li>
+<li>DBMS</li>
+<li>Data Structures</li>
+<li>Object-Oriented Programming (OOP)</li>
+<li>VS Code</li>
+<li>MS Office</li>
+            </ul>
+
+        </div>
+
+
+
+        
+
+    </div>
+
+</div>
+
+</body>
+</html>
