@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html>
+<head>
+       <title>Student Registration</title>
+  <style>
+    *{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#667eea,#764ba2);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+}
+
+.container{
+    background:rgba(255, 255, 255, 0.15);
+backdrop-filter: blur(10px);
+    width:420px;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 0 20px rgba(0,0,0,0.2);
+    color: white;
+}
+
+h1{
+    text-align:center;
+    margin-bottom:5px;
+    
+}
+
+.sub{
+    text-align:center;
+    font-size:14px;
+    opacity:0.8;
+
+}
+
+.row{
+display: flex;
+gap:10px;
+}
+
+input,
+select,
+textarea{
+    width:100%;
+    padding:10px;
+    margin:8px 0;
+        border-radius:8px;
+outline:none;
+}
+
+textarea{
+height:80px;
+resize:none;
+}
+
+.gender{
+display:flex;
+justify-content: space-between;
+    margin:10px 0;
+}
+
+
+
+.buttons{
+    display:flex;
+    justify-content:space-between;
+    }
+
+button{
+    width:48%;
+    padding:10px;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    font-weight:bold;
+transition:0.3s;
+}
+
+button[type="submit"]{
+    background:#00ff99;
+    
+}
+
+button[type="reset"]{
+    background:#ff4d4d;
+    }
+
+button:hover{
+    transform:scale(1.05);
+}
+
+.logout-section{
+    margin-top:15px;
+}
+
+#logoutBtn{
+    width:100%;
+    padding:10px;
+    border:none;
+    border-radius:8px;
+    background:#ff9800;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+#logoutBtn:hover{
+    transform:scale(1.05);
+}
+</style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Student Registration Form</h1>
+
+        <form id="studentForm">
+
+            <label>Full Name</label>
+            <input type="text" id="fullName" required>
+
+            <label>Father's Name</label>
+            <input type="text" id="fatherName" required>
+
+            <label>Email</label>
+            <input type="email" id="email" required>
+
+            <label>Phone Number</label>
+            <input type="tel" id="phone" required>
+
+            <label>Date of Birth</label>
+            <input type="date" id="dob" required>
+
+            <label>Gender</label>
+            <div class="gender">
+                <input type="radio" name="gender" value="Male" required> Male
+                <input type="radio" name="gender" value="Female"> Female
+                <input type="radio" name="gender" value="Other"> Other
+            </div>
+
+            <label>Course</label>
+            <select id="course">
+                <option>BCA</option>
+                <option>BBA</option>
+                <option>B.Com</option>
+                <option>B.Sc AI</option>
+                <option>B.Sc Cyber Security</option>
+            </select>
+
+            <label>Address</label>
+            <textarea id="address" rows="4"></textarea>
+
+            <label>
+                <input type="checkbox" required>
+                I Agree to Terms & Conditions
+            </label>
+
+            <div class="buttons">
+                <button type="submit">Register</button>
+                <button type="reset">Clear</button>
+            </div>
+
+        
+    </div>
+
+<div class="logout-section">
+    <button type="button" id="logoutBtn">Logout</a></button>
+</div>
+</form>
+    <script>
+        console.log("Script Loaded");
+const form = document.getElementById("studentForm");
+
+const inputs= document.querySelectorAll("input, select, textarea");
+
+inputs.forEach(input => {
+input.addEventListener("mouseenter", () =>
+{
+	input.style.transform = "scale(1.03)";
+	input.style.transition = "0.2s";
+	input.style.boxShadow = "0 0 10px rgba(0,0,0,0.3)";
+});
+
+input.addEventListener("mouseleave", () =>
+{
+	input.style.transform = "scale(1)";
+	input.style.boxShadow = "none";
+});
+
+input.addEventListener("focus", () => {
+	input.style.border = "2px solid #00ff99";
+});
+
+input.addEventListener("blur", () => {
+input.style.border = "none";
+});
+});
+
+form.addEventListener("submit", function(e){
+    e.preventDefault();
+
+    const student = {
+        fullName: document.getElementById("fullName").value,
+        fatherName: document.getElementById("fatherName").value,
+        email: document.getElementById("email").value,
+        phone: document.getElementById("phone").value,
+        dob: document.getElementById("dob").value,
+        gender: document.querySelector('input[name="gender"]:checked').value,
+        course: document.getElementById("course").value,
+        address: document.getElementById("address").value
+    };
+
+    let students =
+        JSON.parse(localStorage.getItem("students")) || [];
+
+    students.push(student);
+
+    localStorage.setItem(
+        "students",
+        JSON.stringify(students)
+    );
+
+    alert("Student Registered Successfully!");
+
+    form.reset();
+});
+
+
+document.getElementById("logoutBtn").addEventListener("click", function(){
+
+    if(confirm("Are you sure you want to logout?")){
+
+        localStorage.removeItem("students");
+                window.location.href = "file:///C:/Users/sumit/OneDrive/Desktop/Intern%20Presentation/Studentform.html";
+    }
+
+});
+
+
+    </script>
+
+</body>
+</html>
